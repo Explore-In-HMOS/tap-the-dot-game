@@ -1,4 +1,6 @@
 > **Note:** To access all shared projects, get information about environment setup, and view other guides, please visit [Explore-In-HMOS Index](https://github.com/Explore-In-HMOS/hmos-index).
+>
+> **Catalog:** See this project with related samples on the [catalog website](https://explore-in-hmos.github.io/projects/tap-the-dot-game/), or [browse all samples](https://explore-in-hmos.github.io/).
 
 # Tap The Dot Game
 Tap The Dot is a reflex-based game built for HarmonyOS devices. The goal is simple: tap the dot as quickly as possible when it appears on screen. The game tests your reaction time and gets progressively more difficult as you play.
